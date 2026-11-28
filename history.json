@@ -1287,16 +1287,16 @@
   },
   {
    "date": "2026-11-28",
-   "articles": 199,
+   "articles": 181,
    "stories": 60,
    "share": {
-    "corp": 33.7,
-    "family": 36.2,
-    "pub": 13.6,
-    "nonprofit": 13.6,
-    "coop": 3.0
+    "pub": 18.8,
+    "family": 33.1,
+    "corp": 27.6,
+    "nonprofit": 17.7,
+    "coop": 2.8
    }
   }
  ],
- "updated": "2026-11-28T11:47:49.486010+00:00"
+ "updated": "2026-11-28T20:04:58.468054+00:00"
 }
