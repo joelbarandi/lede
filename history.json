@@ -1418,16 +1418,16 @@
   },
   {
    "date": "2026-12-09",
-   "articles": 299,
+   "articles": 312,
    "stories": 60,
    "share": {
-    "corp": 26.8,
-    "nonprofit": 17.4,
-    "family": 41.5,
-    "pub": 11.7,
-    "coop": 2.7
+    "nonprofit": 17.0,
+    "corp": 24.0,
+    "family": 42.6,
+    "pub": 12.5,
+    "coop": 3.8
    }
   }
  ],
- "updated": "2026-12-09T05:48:26.760674+00:00"
+ "updated": "2026-12-09T21:01:41.258415+00:00"
 }
