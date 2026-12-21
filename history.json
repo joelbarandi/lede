@@ -1562,16 +1562,16 @@
   },
   {
    "date": "2026-12-21",
-   "articles": 229,
+   "articles": 231,
    "stories": 60,
    "share": {
-    "pub": 15.7,
-    "family": 41.9,
-    "nonprofit": 19.7,
-    "corp": 19.7,
-    "coop": 3.1
+    "family": 40.7,
+    "pub": 12.6,
+    "nonprofit": 21.2,
+    "corp": 22.9,
+    "coop": 2.6
    }
   }
  ],
- "updated": "2026-12-21T02:07:16.852958+00:00"
+ "updated": "2026-12-21T08:56:36.563624+00:00"
 }
