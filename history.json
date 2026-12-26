@@ -1622,16 +1622,16 @@
   },
   {
    "date": "2026-12-26",
-   "articles": 203,
+   "articles": 205,
    "stories": 60,
    "share": {
-    "corp": 25.1,
-    "pub": 23.6,
-    "family": 28.6,
-    "nonprofit": 18.7,
-    "coop": 3.9
+    "nonprofit": 16.1,
+    "pub": 25.9,
+    "corp": 20.5,
+    "family": 34.6,
+    "coop": 2.9
    }
   }
  ],
- "updated": "2026-12-26T16:26:34.729638+00:00"
+ "updated": "2026-12-26T20:55:21.942042+00:00"
 }
